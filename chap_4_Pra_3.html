@@ -1,0 +1,103 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveling the Details</title>
+</head>
+<body>
+    <div>
+        <h1>Traveling Details of the Candidate</h1>
+        <hr>
+        <form action="form.java">
+            <label for="name"> Candidate Name:
+                <input type="text"placeholder="Enter your name"><br>
+            </label>
+            <!-- <input type="text"placeholder="Enter your name"><br> 
+           
+            <label for="sectionIda">Chose the section
+                <input type="radio" value="section a" name="section"id="sectionIda"> Section A
+            </label>
+            <label for="sectionIdb">
+                <input type="radio" value="section b" name="section"id="sectionIdb"> Section B
+            </label>
+            <label for="sectionIdc">
+                <input type="radio" value="section c" name="section"id="sectionIdc"> Section C <br>
+            </label>
+            <div>
+                <p>Do you wnt to food
+                    <label for="sectionId">
+                        <input type="radio" value="section k" name="section"id="sectionId"> Yes 
+                    </label>
+                    <label for="sectionIdm">
+                        <input type="radio" value="section m" name="section"id="sectionIdm"> No <br>
+                    </label>
+                </p> 
+            </div>
+            <textarea name="explain" id="explain" cols="30" rows="10" placeholder="Reason for the traveling"></textarea>
+             
+            <div>
+            <label for="Rating">Please provide the feedback:
+                <select name="feedback" id="feedback">
+                    <option value="Rate">Feedback</option>
+                    <option value="Rate">1</option>
+                    <option value="Rate">2</option>
+                    <option value="Rate">3</option>
+                    <option value="Rate">4</option>
+                    <option value="Rate">5</option>
+                </select>
+            </label>
+            </div>
+        </form>
+    </div>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Travelling Details</h1>
+    <form action="main.java">
+        <label for="name"> Enter the candidate name:
+            <input type="text" placeholder="Enter the name"><br>
+        </label>
+        <label for="bus number"> Chose the bus for travelling:
+            <input type="radio"> Maruti
+            <input type="radio"> Sujuki
+            <input type="radio"> Mahindra
+        </label><br>
+        <label for="food"> Chose the food:
+            <input type="radio"> Yes
+            <select name="food" id="food">
+                <option value="Choose">Food Type</option>
+                <option value="Veg">Veg</option>
+                <option value="Non veg">Non Veg</option>
+            </select>
+            <input type="radio"> No
+        </label><br><br>
+        <textarea name="Traveling reasion" id="reasion" cols="40" rows="10" placeholder="Reason for Traveling"></textarea><br>
+        <div>
+        <label for="feedback"> Please give the feedback:
+            <select name="feedback" id="feedback">
+                <option value="Rate">Feedback</option>
+                <option value="Rate">1</option>
+                <option value="Rate">2</option>
+                <option value="Rate">3</option>
+                <option value="Rate">4</option>
+                <option value="Rate">5</option>
+            </select>
+        </label>
+        </div>
+        <div class="submit">
+            <!-- <button>Submit</button> -->
+            <input type="Submit">
+        </div>
+    </form>
+</body>
+</html>

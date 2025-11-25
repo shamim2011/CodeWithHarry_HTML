@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form format</title>
+  </head>
+  <body>
+    <div>
+      
+      <h1>travel form for the Trip</h1>
+      <form action="form.java">
+        <label for="sectionName">Enter the Candidate name:</label><br>
+        <input type="text" placeholder="Enter the name" /><br>
+        <label for="sectionIda">
+            <input type="radio"value="section a"name="section"id="sectionIda"/>section A <br>
+        </label>
+        <label for="selectionIdb">
+            <input type="radio"value="section b"name="section"id="selectionIdb"/>section B <br>
+        </label>
+        <label for="selectionIdc">
+            <input type="radio"value="section c"name="section"id="selectionIdc"/>section C
+        </label> <br>  
+        <label for="Foodcanteen">         
+            <input type="checkbox" name="checkbox tools" id="Foodcanteen" class="red">Wants some food
+        </label> <br>
+        <textarea name="explain" id="explain" cols="50" rows="10" placeholder="Why you wnat to join"></textarea><br>
+        <!-- Select Tag -->
+        <select name="car"id="car">
+          <option value="no-car">select your car</option>
+          <option value="BMW">BMW1</option>
+          <option value="LAMBOR">Lambor</option>
+          <option value="MAHINDRA">mahindra</option>
+          <option value="TATA">TATA</option>
+          <option value="lamorgini">Lamborgini</option>
+          
+        </select>
+      </form>
+    </div>
+    <br>
+    <div>
+      <!-- Embading Vedio -->
+      <!-- Beside the controle we can also do -- autoplay & loop -->
+      <video src="/MyVedio.mp4" controls loop width="500" height="300">Error</video>
+      
+    </div>
+  </body>
+</html>
